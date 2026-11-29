@@ -1,10 +1,9 @@
 {
-  "last_updated": "2026-11-28T19:25:30.359507Z",
-  "total_events": 222,
+  "last_updated": "2026-11-29T19:48:00.409193Z",
+  "total_events": 228,
   "sources": [
     "Academy of Natural Sciences",
     "Arden Theatre",
-    "BalletX",
     "Chris' Jazz Cafe",
     "City Winery",
     "Ensemble Arts Philly",
@@ -32,11 +31,10 @@
       "Walnut Street Theatre: 10 events (links)",
       "FringeArts: 1 events (HTML)",
       "Arden Theatre: 4 events (HTML)",
-      "Chris' Jazz Cafe: 50 events (HTML)",
+      "Chris' Jazz Cafe: 58 events (HTML)",
       "South Jazz Kitchen: 9 events (links)",
       "City Winery: 2 events (links)",
       "Greater Phila. Cultural Alliance: 3 events (HTML)",
-      "BalletX: 3 events (HTML)",
       "Visit Philadelphia Events: 19 events (links)",
       "Philadelphia Museum of Art: 4 events (HTML)",
       "Philadelphia Museum of Art Exhibitions: 4 events (HTML)",
@@ -53,13 +51,14 @@
       "Failed to fetch https://worldcafelive.org/events/ after 3 attempts: HTTPSConnectionPool(host='worldcafelive.org', port=443): Max retries exceeded with url: /events/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "Failed to fetch https://philadelphiadance.org/calendar/: HTTP 522",
       "Failed to fetch https://www.wilmatheater.org/whats-on/: HTTP 404",
-      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x6ffcbb4feed0>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
+      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x76146a6515e0>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
       "Failed to fetch https://ansp.org/exhibits/exhibits/: HTTP 404"
     ],
     "warnings": [
       "Philadelphia Orchestra: 0 events found at https://philorch.ensembleartsphilly.org/tickets-and-events/events",
       "Theatre Philadelphia: 0 events found at https://theatrephiladelphia.org/whats-on-stage",
       "Theatre Philadelphia: 0 events found at https://theatrephiladelphia.org/calendar",
+      "BalletX: 0 events found at https://www.balletx.org/season-and-tickets/",
       "Philadelphia Theatre Company: 0 events found at https://www.philatheatreco.org/",
       "Barnes Foundation: 0 events found at https://www.barnesfoundation.org/whats-on",
       "Barnes Foundation Exhibitions: 0 events found at https://www.barnesfoundation.org/whats-on/exhibitions",
@@ -1698,40 +1697,6 @@
       "description": "Kimberly is about to turn 16, but a rare condition causes her to age rapidly, making her look decades older. As she navigates family dysfunction, her first crush, and possible felony charges, Kimberly remains determined to find happiness."
     },
     {
-      "id": "c59110ef3914",
-      "title": "Chris Oatts Pretty Big Band and Special Guest Vocalist Chelsea Reed",
-      "date_display": "November 28",
-      "date_start": null,
-      "date_end": null,
-      "time": "7:30 PM",
-      "venue": "Chris' Jazz Cafe",
-      "source": "Chris' Jazz Cafe",
-      "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/events/143326",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30 (<u>Friday</u>) / $35 (<u>Saturday</u>)<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105 / $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125 / $130<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
-    },
-    {
-      "id": "a29c1ea0120e",
-      "title": "James Santangelo & The Late Night Jam",
-      "date_display": "November 28",
-      "date_start": null,
-      "date_end": null,
-      "time": "11:00 PM",
-      "venue": "Chris' Jazz Cafe",
-      "source": "Chris' Jazz Cafe",
-      "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/shows/394962",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": "<p>Starting at 11pm</p> <p>$15 General Admission</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\"></a></p> <p>Join our YouTube Channel to watch the show live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\">Chris' Jazz Cafe - YouTube</a></p>"
-    },
-    {
       "id": "aa074f4ddac3",
       "title": "Fresh Cut Orchestra",
       "date_display": "December 01",
@@ -1832,6 +1797,23 @@
         "jazz"
       ],
       "description": "<p> Lucy Wijnands - Vocals<br />Victor North - Saxophone<br />Aaron Graves - Piano<br />Dave Brodie - Bass<br />Wayne Smith Jr. - Drums </p> <p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "008c577da785",
+      "title": "James Santangelo & The Late Night Jam",
+      "date_display": "December 05",
+      "date_start": null,
+      "date_end": null,
+      "time": "11:00 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/shows/395654",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p>Starting at 11pm</p> <p>$15 General Admission</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\"></a></p> <p>Join our YouTube Channel to watch the show live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\">Chris' Jazz Cafe - YouTube</a></p>"
     },
     {
       "id": "6ef8571debbb",
@@ -2123,6 +2105,40 @@
       "description": "Ring in 2027 with your choice of shows! Come early or late and get the best that Chris' has to offer as we say goodbye to 2026 and welcome a new year in 2027. Choose your celebration time ~ 7pm, 9pm or 11pm General Admission ~ includes a la carte menu: $50Dinner & Show package ~ includes 3-course dinner: $150VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $170(Beverages not included) All-in price for Dinner & Show include $20 per person server gratuity"
     },
     {
+      "id": "882d396bdf67",
+      "title": "Omeed Nyman & His Band",
+      "date_display": "January 06",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148095",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "84ea669549a8",
+      "title": "Trumpeter Liam Sutcliffe & His Quintet",
+      "date_display": "January 07",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148096",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
       "id": "c2fa13848138",
       "title": "Alexander Claffy & His All-Star Quintet",
       "date_display": "January 08 - January 09",
@@ -2150,6 +2166,23 @@
       "source": "Chris' Jazz Cafe",
       "source_url": "https://www.chrisjazzcafe.com/events",
       "link": "https://www.chrisjazzcafe.com/events/146016",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "b978b346d078",
+      "title": "Drummer Sammy Miller & The Congregation",
+      "date_display": "January 13",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148097",
       "price": null,
       "categories": [
         "jazz"
@@ -2189,6 +2222,40 @@
         "jazz"
       ],
       "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "9d7d2e53883b",
+      "title": "Vocalist Declan Cashman & His Band",
+      "date_display": "January 20",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148098",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "529fb30f5bea",
+      "title": "Guitarist Mike Raymond & His Octet",
+      "date_display": "January 21",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148094",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
     },
     {
       "id": "2d640c6300d0",
@@ -2276,6 +2343,23 @@
       "description": "<p> <b><u>Show Times: 7:30pm &amp; 9:30pm</u> Friday ($35) / Saturday ($40)</b><br /><b>General Admission</b> ~ a la carte menu: $35 / $40<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110 / $115<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130 / $135<br />(<i>Beverages not included</i>) </p> <p> All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees. </p> <p> Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a> </p>"
     },
     {
+      "id": "6a6e46b2e288",
+      "title": "Ana\u00efs Reno Performing Music of Cole Porter & Frank Sinatra w/ The Tim Brey & Jack Sinclair Quartet",
+      "date_display": "February 14",
+      "date_start": null,
+      "date_end": null,
+      "time": "2:00 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148093",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p>Set Times: 2 PM &amp; 4 PM</p><p>TICKETS ON SALE SOON!</p>"
+    },
+    {
       "id": "6bb8f7b85051",
       "title": "Drummer Chris Beck & His Quartet",
       "date_display": "February 19",
@@ -2291,6 +2375,23 @@
         "jazz"
       ],
       "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "d9ffb4b79185",
+      "title": "Saxophonist Antonio Hart & His Quartet",
+      "date_display": "February 20",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148099",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
     },
     {
       "id": "37994cb385ff",
@@ -2359,6 +2460,57 @@
         "jazz"
       ],
       "description": "<p> Anthony Hervey - Trumpet<br />Langston Hughes II - Alto Saxophone<br />Aayushi Karnik - Guitar<br />Tyler Bullock - Piano<br />Jonathan Muir-Cotton - Bass<br />Tyson Jackson - Drums </p> <p> <b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>) </p> <p> All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees. </p> <p> Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a> </p>"
+    },
+    {
+      "id": "6acd1b1d8fb5",
+      "title": "Pianist Caelan Cardello & His Quintet",
+      "date_display": "March 19",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148100",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "3010fe7db21d",
+      "title": "Drummer Webb Thomas & His Superband",
+      "date_display": "March 26",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148105",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $25<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $100<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $120<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "704e7f84eab3",
+      "title": "Saxophonist Ken Fowser & His Quartet Featuring Guitarist Matthew Rotker-Lynn",
+      "date_display": "March 27",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148101",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
     },
     {
       "id": "52c96f7b8152",
@@ -2434,7 +2586,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "7:00 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2443,7 +2595,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Friday &amp; Saturday Showtimes 7:00PM &amp; 9:30PM | Sunday Showtimes 6:00PM &amp; 8:30PMNamed the Chicago Tribune&rsquo;s 2020 person of the Year in Jazz, Tammy McCann is an internationally recognized Jazz Vocalist and is currently Artist in Residence for the Music Institute of Chicago. Her powerful, sultry, and emotionally charged voice paints pictures and tells stories by merging Classical vocal technique and Gospel esthetic with Jazz to create a sound that is completely her own.Chicago Tribune&rsquo;s Arts Critic, Howard Reich says McCann has, &ldquo;A voice that soars in all registers, at all tempos, on all occasions... a voice that inspires wonder!&rdquo; Alyce Claerbaut, President of Strayhorn Songs Publishing, Inc. and mentor to McCann says, &ldquo;Tammy is a star with a one-of-a-"
+      "description": null
     },
     {
       "id": "990aa473274c",
@@ -2451,7 +2603,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "6:30 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2460,7 +2612,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Jazmin is a renowned jazz saxophonist and educator known for her contemporary jazz, R&amp;B, and gospel work. She gained recognition by winning the Smooth Jazz Cruise&#39;s Show Your Talent competition in 2014. Her album *The Story of Jazz* won an NAACP Image Award in 2019, while her fourth album, *Forever Jaz*, was nominated in 2022. Named Best New Smooth Jazz Artist by the Smooth Jazz Network in 2017, she has performed at events like The Dave Koz Cruise and the Newport Beach Jazz Festival"
+      "description": null
     },
     {
       "id": "9d9194764b17",
@@ -2468,7 +2620,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "11:00 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2477,7 +2629,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Celebrate the holiday season in style with award-winning duo Sounds of April &amp; Randall. Join us for an unforgettable evening of timeless classics and beloved holiday melodies that capture the warmth, joy, and nostalgia of this magical time of year.Let the music of the season fill your heart as April &amp; Randall bring their signature blend of jazz, soul, and heartfelt storytelling to cherished holiday favorites. Come together with family and friends to celebrate the spirit of togetherness, love, and harmony.It&rsquo;s an evening of music, memories, and holiday joy that will warm your heart and lift your spirits. Don&rsquo;t miss this special celebration of the season!"
+      "description": null
     },
     {
       "id": "140ed3671635",
@@ -2485,7 +2637,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "11:00 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2494,7 +2646,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Remembering Grover Washington Jr.: 27 years ago today, we lost a legendary jazz-funk and soul-jazz saxophonist known for his Grammy-winning work. A pioneer of smooth jazz, he wrote and produced iconic hits in the 1970s and 1980s, including &quot;Mister Magic,&quot; &quot;Winelight,&quot; and &quot;Just the Two of Us&quot; with Bill Withers. His collaborations with artists like Patti LaBelle and Phyllis Hyman highlighted his incredible talent."
+      "description": null
     },
     {
       "id": "ed2c72c45e80",
@@ -2502,7 +2654,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "11:00 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2511,7 +2663,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "This sultry singer-songwriter has graced stages in her hometown of Philadelphia and across the globe, winning fans and admirers alike with her extraordinary voice and presence. Highly regarded in the music community for her vocal dexterity, mesmerizing performances and &nbsp;genuinely warm personality.Born and raised in South Philadelphia, music has been a part of her life since she was a teenager. It was in her early adulthood that the industry took notice of her vocal talent when she got her start touring as a vocalist with Jazzy Jeff and Will Smith, aka Jazzy Jeff and The Fresh Prince.&nbsp;Since then, Carol has blessed the tracks of many distinguished artists. She is featured on records by Anthony Hamilton, Jill Scott, Norman Brown, Kindred The Family Soul, Gerald Veasley, Jeff Bradsha"
+      "description": null
     },
     {
       "id": "ff18c358aca9",
@@ -2519,7 +2671,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "6:30 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2528,7 +2680,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Maya Belardo, &nbsp;known as &ldquo;The Princess of Jazz&rdquo; in her hometown of Wilmington, DE is passionate about jazz and being a positive example of young womanhood to all princesses. She fell in love with jazz around the age of 12 when she heard a recording of Nat King Cole singing, &ldquo;Nature Boy.&rdquo; She&rsquo;s been inspired by many jazz legends who have paved the way for her to sing this music today.&nbsp;V. Shayne Frederick is &quot;soulful&quot; [DownBeat] &ldquo;one to watch, a shining light,&rdquo; [Philadelphia Inquirer] and &quot;one of the region&#39;s greatest jazz singers.&rdquo; [Metro Philadelphia] &nbsp;He&rsquo;s electrified TEDx, NPR, Philadelphia Orchestra, frequent performances at The Barnes Foundation, Philadelphia Museum of Art, extensive residencies at u"
+      "description": null
     },
     {
       "id": "a66cc77057a3",
@@ -2536,7 +2688,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "11:00 PM",
+      "time": null,
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2545,7 +2697,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "Nasir Dickerson, BA, MA Nasir Dickerson is an Emmy Award-winning music educator, saxophonist, kora player, African flutist, composer, producer, and recording artist. A student of the late greats Charles Bowen, Robert &ldquo;Bootsie&rdquo; Barnes, and Leon Mitchell, and presently Cullen Knight, Nasir is the leader of the jazz sextet The Renaissance Messengers and Life Light Empower, and serves as Artistic/Music Director of The Universal African Dance &amp; Drum Ensemble. Nasir has performed with artists including Lauryn Hill, Dave Chappelle, Erykah Badu, Doechii, Busta Rhymes, Wyclef Jean, Angie Stone, The Legendary Roots Crew, Bilal, Questlove, and Jeff Bradshaw, among many others. He has also opened for jazz legends including Dr. Donald Byrd, Robert &ldquo;Bootsie&rdquo; Barnes, Wallace R"
+      "description": null
     },
     {
       "id": "43c5e40c1d0d",
@@ -2560,7 +2712,7 @@
       "link": "https://citywinery.com/pages/events/philadelphia-black-friday",
       "price": null,
       "categories": [],
-      "description": "Wine and live music in Philadelphia. Vinofile VIP members get 33% off select City Winery shows from Nov 25. Join for tickets 48 hours early, no fees."
+      "description": null
     },
     {
       "id": "1e45108ccf13",
@@ -2621,60 +2773,6 @@
       "price": null,
       "categories": [],
       "description": "Join the Greater Philadelphia Cultural Alliance for its 2026 Annual Meeting & Arts Party\u2014a night of community and celebration! We are thrilled to invite you to the Greater Philadelphia Cultural Alliance\u2019s Annual Meeting & Arts Party. The event will be held on Tuesday, October 13, 2026 at Independence Seaport Museum. This year\u2019s theme, \u201cAnchoring Histories, Navigating Futures,\u201d celebrates the..."
-    },
-    {
-      "id": "7e0b4f8cc859",
-      "title": "Dance eXchange",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": null,
-      "venue": null,
-      "source": "BalletX",
-      "source_url": "https://www.balletx.org/season-and-tickets/",
-      "link": "https://www.balletx.org/dance-exchange/",
-      "price": null,
-      "categories": [
-        "ballet",
-        "dance"
-      ],
-      "description": null
-    },
-    {
-      "id": "da74d3abdc28",
-      "title": "For Artists",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": null,
-      "venue": null,
-      "source": "BalletX",
-      "source_url": "https://www.balletx.org/season-and-tickets/",
-      "link": "https://www.balletx.org/for-artists/",
-      "price": null,
-      "categories": [
-        "ballet",
-        "dance"
-      ],
-      "description": null
-    },
-    {
-      "id": "4f348e654a28",
-      "title": "Ways to Support",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": null,
-      "venue": null,
-      "source": "BalletX",
-      "source_url": "https://www.balletx.org/season-and-tickets/",
-      "link": "https://www.balletx.org/ways-to-support/",
-      "price": null,
-      "categories": [
-        "ballet",
-        "dance"
-      ],
-      "description": null
     },
     {
       "id": "a1592309ea02",
