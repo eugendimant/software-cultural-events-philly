@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T00:46:00.986882Z",
+  "last_updated": "2026-12-02T09:52:42.680040Z",
   "total_events": 228,
   "sources": [
     "Academy of Natural Sciences",
@@ -32,9 +32,9 @@
       "Walnut Street Theatre: 10 events (links)",
       "FringeArts: 1 events (HTML)",
       "Arden Theatre: 4 events (HTML)",
-      "Chris' Jazz Cafe: 58 events (HTML)",
-      "South Jazz Kitchen: 8 events (links)",
-      "City Winery: 2 events (links)",
+      "Chris' Jazz Cafe: 57 events (HTML)",
+      "South Jazz Kitchen: 10 events (links)",
+      "City Winery: 1 events (links)",
       "Greater Phila. Cultural Alliance: 3 events (HTML)",
       "BalletX: 3 events (HTML)",
       "Visit Philadelphia Events: 18 events (links)",
@@ -53,7 +53,7 @@
       "Failed to fetch https://worldcafelive.org/events/ after 3 attempts: HTTPSConnectionPool(host='worldcafelive.org', port=443): Max retries exceeded with url: /events/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "Failed to fetch https://philadelphiadance.org/calendar/: HTTP 522",
       "Failed to fetch https://www.wilmatheater.org/whats-on/: HTTP 404",
-      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x776a437ea840>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
+      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x7e7976fa7860>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
       "Failed to fetch https://ansp.org/exhibits/exhibits/: HTTP 404"
     ],
     "warnings": [
@@ -435,21 +435,6 @@
       "description": "Meet Jenna, a waitress and expert pie-maker who dreams of a way out of her small town and rocky marriage. Pouring her heart into her pies, she crafts desserts that mirror her topsy-turvy life such as \u201cThe Key (Lime) to Happiness Pie\u201d and \u201cBetrayed By My Eggs Pie."
     },
     {
-      "id": "36c5a30407c0",
-      "title": "Yohay Sponder: Genesis",
-      "date_display": "Feb 18, 2027",
-      "date_start": "2027-02-18",
-      "date_end": "2027-02-18",
-      "time": "7:00 PM",
-      "venue": "Miller Theater",
-      "source": "Ensemble Arts Philly",
-      "source_url": "https://www.ensembleartsphilly.org/tickets-and-events",
-      "link": "https://www.ensembleartsphilly.org/tickets-and-events/ensemble-arts-philly-presents/yohay-sponder",
-      "price": null,
-      "categories": [],
-      "description": "Yohay Sponder is an Israeli bilingual standup comedian turned international sensation. With over 20 years of experience, Sponder brings his optimistic outlook on life to the stage."
-    },
-    {
       "id": "23c60646c6c3",
       "title": "PAW Patrol Live! \"A Mighty Adventure\"",
       "date_display": "Feb 20 - Feb 21, 2027",
@@ -514,6 +499,24 @@
         "dance"
       ],
       "description": "Experience the original phenomenon. A thrilling celebration of music and dance, Riverdance returns in a spectacular new production with Grammy Award-winning music, breathtaking choreography, and explosive energy."
+    },
+    {
+      "id": "071f1ab02c6d",
+      "title": "Nish Kumar",
+      "date_display": "Mar 13, 2027",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-13",
+      "time": "7:30 PM",
+      "venue": "Perelman Theater in the Kimmel Center",
+      "source": "Ensemble Arts Philly",
+      "source_url": "https://www.ensembleartsphilly.org/tickets-and-events",
+      "link": "https://www.ensembleartsphilly.org/tickets-and-events/ensemble-arts-philly-presents/nish-kumar",
+      "price": null,
+      "categories": [
+        "classical",
+        "concert"
+      ],
+      "description": "The UK's leading political comic Nish Kumar\u2014co-host of the hugely popular podcast Pod Save the UK, former host of axed BBC show The Mash Report, and one of Taskmaster's greatest losers\u2014is back on tour across North America, with a formidable batch of passionate, progressive stand-up for the ages."
     },
     {
       "id": "7c7c9214bae2",
@@ -1420,7 +1423,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "17:30 PM",
+      "time": "7:30 PM",
       "venue": "Walnut Street Theatre",
       "source": "Walnut Street Theatre",
       "source_url": "https://www.walnutstreettheatre.org/season/mainstage.php",
@@ -1679,23 +1682,6 @@
         "theater"
       ],
       "description": "Kimberly is about to turn 16, but a rare condition causes her to age rapidly, making her look decades older. As she navigates family dysfunction, her first crush, and possible felony charges, Kimberly remains determined to find happiness."
-    },
-    {
-      "id": "aa074f4ddac3",
-      "title": "Fresh Cut Orchestra",
-      "date_display": "December 01",
-      "date_start": null,
-      "date_end": null,
-      "time": "7:30 PM",
-      "venue": "Chris' Jazz Cafe",
-      "source": "Chris' Jazz Cafe",
-      "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/events/145761",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": "<p> <strong></strong> <br /> Gabrielle Murphy, alto saxophone <br /> Orrin Evans, piano <br /> Sunceray Tabler, drums <br /> Jordan McBride, bass </p> <p> <u><b>Set times 7:30pm &amp; 9:00pm</b></u> </p> <p> General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $100<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $95<br />(Beverages not included) </p> <p> All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees. </p> <p> <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a> </p> <p> Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a> </p>"
     },
     {
       "id": "feaedc2b3ddf",
@@ -2570,7 +2556,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": null,
+      "time": "6:30 PM",
       "venue": "South Jazz Kitchen",
       "source": "South Jazz Kitchen",
       "source_url": "https://www.southjazzkitchen.com/jazz-club/",
@@ -2579,7 +2565,7 @@
       "categories": [
         "jazz"
       ],
-      "description": null
+      "description": "Jazmin is a renowned jazz saxophonist and educator known for her contemporary jazz, R&amp;B, and gospel work. She gained recognition by winning the Smooth Jazz Cruise&#39;s Show Your Talent competition in 2014. Her album *The Story of Jazz* won an NAACP Image Award in 2019, while her fourth album, *Forever Jaz*, was nominated in 2022. Named Best New Smooth Jazz Artist by the Smooth Jazz Network in 2017, she has performed at events like The Dave Koz Cruise and the Newport Beach Jazz Festival"
     },
     {
       "id": "9d9194764b17",
@@ -2667,18 +2653,37 @@
       "description": null
     },
     {
-      "id": "43c5e40c1d0d",
-      "title": "Black Friday",
+      "id": "cc36c1f0ea33",
+      "title": "Late Dinner & Jazz Show | New Year's Eve | THURS DEC 31 2026 | The Arpeggio Jazz Ensemble featuring Sherry Butler & Warren Cooper | Seatings at 9:30 & 10:00PM",
       "date_display": "",
       "date_start": null,
       "date_end": null,
       "time": null,
-      "venue": "City Winery Philadelphia",
-      "source": "City Winery",
-      "source_url": "https://citywinery.com/pages/events/philadelphia",
-      "link": "https://citywinery.com/pages/events/philadelphia",
+      "venue": "South Jazz Kitchen",
+      "source": "South Jazz Kitchen",
+      "source_url": "https://www.southjazzkitchen.com/jazz-club/",
+      "link": "https://www.southjazzkitchen.com/event/new-years-eve-2026-early-dinner-show-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-630-and-700pm-copy/",
       "price": null,
-      "categories": [],
+      "categories": [
+        "jazz"
+      ],
+      "description": null
+    },
+    {
+      "id": "5e3a2771c335",
+      "title": "New Year's Eve 2026 | EARLY DINNER & SHOW | The Arpeggio Jazz Ensemble featuring Sherry Butler & Warren Cooper | Seatings at 6:30 and 7:00PM",
+      "date_display": "",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "venue": "South Jazz Kitchen",
+      "source": "South Jazz Kitchen",
+      "source_url": "https://www.southjazzkitchen.com/jazz-club/",
+      "link": "https://www.southjazzkitchen.com/event/new-years-eve-2026-early-dinner-show-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-630-and-700pm/",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
       "description": null
     },
     {
@@ -3036,21 +3041,6 @@
       "description": null
     },
     {
-      "id": "50f5eba914d6",
-      "title": "Fall Events in Philadelphia Fall Events in Philadelphia Fall Events in Philadelphia Category",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": null,
-      "venue": null,
-      "source": "Visit Philadelphia Events",
-      "source_url": "https://www.visitphilly.com/things-to-do/events/",
-      "link": "https://www.visitphilly.com/events/fall-events/",
-      "price": null,
-      "categories": [],
-      "description": null
-    },
-    {
       "id": "edec4ac02c01",
       "title": "Winter Events in Philadelphia Winter Events in Philadelphia Winter Events in Philadelphia Category",
       "date_display": "",
@@ -3061,6 +3051,21 @@
       "source": "Visit Philadelphia Events",
       "source_url": "https://www.visitphilly.com/things-to-do/events/",
       "link": "https://www.visitphilly.com/events/winter-events/",
+      "price": null,
+      "categories": [],
+      "description": null
+    },
+    {
+      "id": "50f5eba914d6",
+      "title": "Fall Events in Philadelphia Fall Events in Philadelphia Fall Events in Philadelphia Category",
+      "date_display": "",
+      "date_start": null,
+      "date_end": null,
+      "time": null,
+      "venue": null,
+      "source": "Visit Philadelphia Events",
+      "source_url": "https://www.visitphilly.com/things-to-do/events/",
+      "link": "https://www.visitphilly.com/events/fall-events/",
       "price": null,
       "categories": [],
       "description": null
@@ -3080,7 +3085,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Open today: 10am-5pm"
+      "description": "Closed today"
     },
     {
       "id": "a41c3cba7106",
@@ -3114,7 +3119,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Open today: 10am-5pm"
+      "description": "Closed today"
     },
     {
       "id": "08d8ed5f5440",
@@ -3131,7 +3136,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Open today: 10am-5pm"
+      "description": "Closed today"
     },
     {
       "id": "f4dc9cd75850",
@@ -3165,7 +3170,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Open today: 10am-5pm"
+      "description": "Closed today"
     },
     {
       "id": "0365676fdf6f",
