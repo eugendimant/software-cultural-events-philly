@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T14:15:15.976728Z",
-  "total_events": 231,
+  "last_updated": "2026-12-04T20:11:02.742599Z",
+  "total_events": 233,
   "sources": [
     "Academy of Natural Sciences",
     "Arden Theatre",
@@ -26,14 +26,14 @@
   ],
   "scrape_report": {
     "successes": [
-      "Ensemble Arts Philly: 22 events (HTML)",
+      "Ensemble Arts Philly: 23 events (HTML)",
       "Penn Live Arts: 40 events (links)",
       "Opera Philadelphia: 13 events (HTML)",
       "Walnut Street Theatre: 10 events (links)",
-      "FringeArts: 3 events (HTML)",
+      "FringeArts: 4 events (HTML)",
       "Arden Theatre: 4 events (HTML)",
-      "Chris' Jazz Cafe: 60 events (HTML)",
-      "South Jazz Kitchen: 10 events (links)",
+      "Chris' Jazz Cafe: 68 events (HTML)",
+      "South Jazz Kitchen: 9 events (links)",
       "City Winery: 1 events (links)",
       "Greater Phila. Cultural Alliance: 3 events (HTML)",
       "BalletX: 3 events (HTML)",
@@ -53,7 +53,7 @@
       "Failed to fetch https://worldcafelive.org/events/ after 3 attempts: HTTPSConnectionPool(host='worldcafelive.org', port=443): Max retries exceeded with url: /events/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
       "Failed to fetch https://philadelphiadance.org/calendar/: HTTP 522",
       "Failed to fetch https://www.wilmatheater.org/whats-on/: HTTP 404",
-      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x72d5c8dc7020>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
+      "Failed to fetch https://phillyfunguide.com/ after 3 attempts: HTTPSConnectionPool(host='phillyfunguide.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='phillyfunguide.com', port=443) at 0x7071f234d9d0>, 'Connection to phillyfunguide.com timed out. (connect timeout=20)'))",
       "Failed to fetch https://ansp.org/exhibits/exhibits/: HTTP 404"
     ],
     "warnings": [
@@ -552,6 +552,21 @@
       "description": "Syncopated Ladies Live! is a ground-breaking mixed-media concert for theatergoers of all ages featuring a diverse all-female cast celebrating sisterhood, the power of joy, and tap dance! Get to know the ladies as they share their inspiring journeys to reach for their dreams through the art of tap dance."
     },
     {
+      "id": "553dbc2af264",
+      "title": "Michelle Zauner",
+      "date_display": "Apr 28, 2027",
+      "date_start": "2027-04-28",
+      "date_end": "2027-04-28",
+      "time": "7:30 PM",
+      "venue": "Miller Theater",
+      "source": "Ensemble Arts Philly",
+      "source_url": "https://www.ensembleartsphilly.org/tickets-and-events",
+      "link": "https://www.ensembleartsphilly.org/tickets-and-events/ensemble-arts-philly-presents/michelle-zauner",
+      "price": null,
+      "categories": [],
+      "description": "Michelle Zauner is a musician and author based in New York City. She has won acclaim from major music outlets around the world for her 2021 album, Jubilee, which earned two Grammy nominations for Best New Artist and Best Alternative Music Album."
+    },
+    {
       "id": "59b46cbda0f2",
       "title": "Green Eggs and Ham",
       "date_display": "May 1, 2027",
@@ -600,6 +615,24 @@
       "description": null
     },
     {
+      "id": "8a233e1cd71a",
+      "title": "Penny Loafers",
+      "date_display": "",
+      "date_start": null,
+      "date_end": null,
+      "time": "6:00 PM",
+      "venue": "Annenberg Center",
+      "source": "Penn Live Arts",
+      "source_url": "https://pennlivearts.org/events/",
+      "link": "https://pennlivearts.org/event/penny-loafers-icarbly",
+      "price": null,
+      "categories": [
+        "concert",
+        "dance"
+      ],
+      "description": "In 5, 4, 3, 2\u2026 This fall, the Penny Loafers are going live with their show, \u201ciCarbly\u201d! Tune in for a night of sky-high notes and powerhouse vocals as they bring your favorite web show to the stage. With unforgettable music from artists like Ariana Grande, Paramore, and Yebba, this is one webcast you won\u2019t want to miss!"
+    },
+    {
       "id": "2de64b2c9b48",
       "title": "Stimulus Children's Theater",
       "date_display": "",
@@ -617,24 +650,6 @@
         "theater"
       ],
       "description": "As the demigod son of a Greek god, Percy Jackson has newly-discovered powers he can\u2019t control, a destiny he doesn\u2019t want, and a mythology textbook\u2019s worth of monsters on his trail. When Zeus\u2019s lightning bolt is stolen and Percy becomes the prime suspect, he has to find and return the bolt to prove his innocence and prevent a war between the gods. But to succeed on his quest, Percy will have to do more than catch the thief. He must travel to the Underworld and back, solve the riddle of the Oracle which warns him of betrayal by a friend, and come to terms with the father who abandoned him."
-    },
-    {
-      "id": "8a233e1cd71a",
-      "title": "Penny Loafers",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": "6:00 PM",
-      "venue": "Annenberg Center",
-      "source": "Penn Live Arts",
-      "source_url": "https://pennlivearts.org/events/",
-      "link": "https://pennlivearts.org/event/penny-loafers-icarbly",
-      "price": null,
-      "categories": [
-        "concert",
-        "dance"
-      ],
-      "description": "In 5, 4, 3, 2\u2026 This fall, the Penny Loafers are going live with their show, \u201ciCarbly\u201d! Tune in for a night of sky-high notes and powerhouse vocals as they bring your favorite web show to the stage. With unforgettable music from artists like Ariana Grande, Paramore, and Yebba, this is one webcast you won\u2019t want to miss!"
     },
     {
       "id": "bc18d6187890",
@@ -1441,7 +1456,7 @@
       "date_display": "",
       "date_start": null,
       "date_end": null,
-      "time": "7:30 PM",
+      "time": "47:30 PM",
       "venue": "Walnut Street Theatre",
       "source": "Walnut Street Theatre",
       "source_url": "https://www.walnutstreettheatre.org/season/mainstage.php",
@@ -1616,6 +1631,24 @@
       "description": "About Us History Staff & Board Artists Creating Art Opportunities Rentals Virtual Tour News & Media Contact Us"
     },
     {
+      "id": "5513d774fbc9",
+      "title": "Scratch Nights",
+      "date_display": "",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:00 PM",
+      "venue": "FringeArts",
+      "source": "FringeArts",
+      "source_url": "https://fringearts.com/programs/",
+      "link": "https://fringearts.com/event/scratch-nights/",
+      "price": null,
+      "categories": [
+        "dance",
+        "theater"
+      ],
+      "description": null
+    },
+    {
       "id": "09f73bb206db",
       "title": "Topdog/Underdog",
       "date_display": "",
@@ -1682,40 +1715,6 @@
         "theater"
       ],
       "description": "Kimberly is about to turn 16, but a rare condition causes her to age rapidly, making her look decades older. As she navigates family dysfunction, her first crush, and possible felony charges, Kimberly remains determined to find happiness."
-    },
-    {
-      "id": "0884aba3b181",
-      "title": "Hoppin' John Orchestra 30 Year Anniversary",
-      "date_display": "December 03",
-      "date_start": null,
-      "date_end": null,
-      "time": "7:30 PM",
-      "venue": "Chris' Jazz Cafe",
-      "source": "Chris' Jazz Cafe",
-      "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/events/143850",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
-    },
-    {
-      "id": "93786c9196f4",
-      "title": "James McGovern & His Quintet",
-      "date_display": "December 03",
-      "date_start": null,
-      "date_end": null,
-      "time": "10:30 PM",
-      "venue": "Chris' Jazz Cafe",
-      "source": "Chris' Jazz Cafe",
-      "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/shows/391951",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": "<p><b><u>Starting at 10:30pm</u></b></p> <p>$15 General Admission</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\"></a></p> <p>Join our YouTube Channel to watch the show live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\">Chris' Jazz Cafe - YouTube</a></p>"
     },
     {
       "id": "63deb1004d1d",
@@ -1818,6 +1817,23 @@
         "jazz"
       ],
       "description": "<p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
+      "id": "e48bbf034622",
+      "title": "James McGovern & His Quintet",
+      "date_display": "December 10",
+      "date_start": null,
+      "date_end": null,
+      "time": "10:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/shows/391952",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p><b><u>Starting at 10:30pm</u></b></p> <p>$15 General Admission</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\"></a></p> <p>Join our YouTube Channel to watch the show live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\">Chris' Jazz Cafe - YouTube</a></p>"
     },
     {
       "id": "f85f303b2a1b",
@@ -2058,6 +2074,23 @@
       "description": "Ring in 2027 with your choice of shows! Come early or late and get the best that Chris' has to offer as we say goodbye to 2026 and welcome a new year in 2027. Choose your celebration time ~ 7pm, 9pm or 11pm General Admission ~ includes a la carte menu: $50Dinner & Show package ~ includes 3-course dinner: $150VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $170(Beverages not included) All-in price for Dinner & Show include $20 per person server gratuity"
     },
     {
+      "id": "eedf1ec6dcb8",
+      "title": "Jennifer McNamara Quartet",
+      "date_display": "January 05",
+      "date_start": null,
+      "date_end": null,
+      "time": "7:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/events/148571",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p> Lazz Rey, guitar <br />Matt Kahn, guitar <br />Finn Carroll, bass<br />Jennifer McNamara, drums </p><p><u><b>Set times 7:30pm &amp; 9:00pm</b></u></p> <p>General Admission ~ a la carte menu: $20<br />Dinner &amp; Show ~ includes 3-course dinner: $80<br />VIP Dinner &amp; Show ~ includes dinner above and upgrade to stage-front seating: $100<br />(Beverages not included)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($12) added to Dinner &amp; Show fees.</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\"></a></p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+    },
+    {
       "id": "882d396bdf67",
       "title": "Omeed Nyman & His Band",
       "date_display": "January 06",
@@ -2279,6 +2312,23 @@
       "description": "<p><b><u>Admission</u></b>: <u>Friday </u>= $40, <u>Saturday </u>= $45</p> <p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $40 / $45<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $115 / $120<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $135 / $140<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
     },
     {
+      "id": "7a296c27bf5d",
+      "title": "Saxophonist Isaac Hanson & His Quartet",
+      "date_display": "January 28",
+      "date_start": null,
+      "date_end": null,
+      "time": "10:30 PM",
+      "venue": "Chris' Jazz Cafe",
+      "source": "Chris' Jazz Cafe",
+      "source_url": "https://www.chrisjazzcafe.com/events",
+      "link": "https://www.chrisjazzcafe.com/shows/398441",
+      "price": null,
+      "categories": [
+        "jazz"
+      ],
+      "description": "<p> Isaac Hanson - Saxophone<br />Liam Ritter - Guitar<br />Emily Rota - Bass<br />Antonio Toro - Drums<br /> </p><p><b><u>Starting at 10:30pm</u></b></p> <p>$15 General Admission</p> <p><a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\"></a></p> <p>Join our YouTube Channel to watch the show live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\">Chris' Jazz Cafe - YouTube</a></p>"
+    },
+    {
       "id": "4e8e73bdb6b4",
       "title": "Pianist Brandon Goldberg & His Trio",
       "date_display": "January 29 - January 30",
@@ -2361,7 +2411,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p>Set Times: 2 PM &amp; 4 PM</p><p>TICKETS ON SALE SOON!</p>"
+      "description": "Set Times: 2 PM & 4 PMTICKETS ON SALE SOON!"
     },
     {
       "id": "6bb8f7b85051",
@@ -2378,7 +2428,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p> Jonathan Beshay - Tenor &amp; Soprano Saxophone<br />Wilfie Williams - Piano<br />Ahmed McLemore - Bass<br />Chris Beck - Drums </p> <p> <b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>) </p> <p> All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees. </p> <p> Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a> </p>"
+      "description": "Jonathan Beshay - Tenor & Soprano SaxophoneWilfie Williams - PianoAhmed McLemore - BassChris Beck - Drums Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $30Dinner & Show package ~ includes 3-course dinner: $105VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "d9ffb4b79185",
@@ -2395,7 +2445,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $35Dinner & Show package ~ includes 3-course dinner: $110VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "37994cb385ff",
@@ -2412,7 +2462,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Admission</u></b>: <u>Friday </u>= $40, <u>Saturday </u>= $45</p> <p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $40 / $45<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $115 / $120<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $135 / $140<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Admission: Friday = $40, Saturday = $45 Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $40 / $45Dinner & Show package ~ includes 3-course dinner: $115 / $120VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $135 / $140(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "6c79cce4590c",
@@ -2429,7 +2479,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $35Dinner & Show package ~ includes 3-course dinner: $110VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "12ee9a631001",
@@ -2446,7 +2496,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $30Dinner & Show package ~ includes 3-course dinner: $105VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "50d0d6f87f03",
@@ -2463,11 +2513,11 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p> Anthony Hervey - Trumpet<br />Langston Hughes II - Alto Saxophone<br />Aayushi Karnik - Guitar<br />Tyler Bullock - Piano<br />Jonathan Muir-Cotton - Bass<br />Tyson Jackson - Drums </p> <p> <b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $35<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $110<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $130<br />(<i>Beverages not included</i>) </p> <p> All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees. </p> <p> Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a> </p>"
+      "description": "Anthony Hervey - TrumpetLangston Hughes II - Alto SaxophoneAayushi Karnik - GuitarTyler Bullock - PianoJonathan Muir-Cotton - BassTyson Jackson - Drums Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $35Dinner & Show package ~ includes 3-course dinner: $110VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube"
     },
     {
-      "id": "6acd1b1d8fb5",
-      "title": "Pianist Caelan Cardello & His Quintet",
+      "id": "d42cfb64ab40",
+      "title": "Saxophonist Sam Dillon & His Quartet",
       "date_display": "March 19",
       "date_start": null,
       "date_end": null,
@@ -2475,12 +2525,12 @@
       "venue": "Chris' Jazz Cafe",
       "source": "Chris' Jazz Cafe",
       "source_url": "https://www.chrisjazzcafe.com/events",
-      "link": "https://www.chrisjazzcafe.com/events/148100",
+      "link": "https://www.chrisjazzcafe.com/events/148582",
       "price": null,
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $25Dinner & Show package ~ includes 3-course dinner: $100VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $120(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "3010fe7db21d",
@@ -2497,7 +2547,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $25<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $100<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $120<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $25Dinner & Show package ~ includes 3-course dinner: $100VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $120(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "704e7f84eab3",
@@ -2514,7 +2564,7 @@
       "categories": [
         "jazz"
       ],
-      "description": "<p><b><u>Show Times: 7:30pm &amp; 9:30pm</u></b><br /><b>General Admission</b> ~ a la carte menu: $30<br /><b>Dinner &amp; Show package</b> ~ includes 3-course dinner: $105<br /><b>VIP Dinner &amp; Show package</b> ~ includes 3-course dinner and stage-front seating: $125<br />(<i>Beverages not included</i>)</p> <p>All-In Price at check out inclusive of taxes &amp; fees. Server gratuity ($15) added to Dinner &amp; Show fees.</p> <p>Join our YouTube Channel to watch live: <a href=\"https://www.youtube.com/@ChrisJazzCafePhilly\" target=\"_blank\">Chris' Jazz Cafe</a></p>"
+      "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $30Dinner & Show package ~ includes 3-course dinner: $105VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
     },
     {
       "id": "52c96f7b8152",
@@ -2549,23 +2599,6 @@
         "jazz"
       ],
       "description": "Show Times: 7:30pm & 9:30pmGeneral Admission ~ a la carte menu: $35Dinner & Show package ~ includes 3-course dinner: $110VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130(Beverages not included) All-In Price at check out inclusive of taxes & fees. Server gratuity ($15) added to Dinner & Show fees. Join our YouTube Channel to watch live: Chris' Jazz Cafe"
-    },
-    {
-      "id": "bf4b6fc936ca",
-      "title": "JJ Sansaverino Christmas Concert presented by Unscripted Jazz",
-      "date_display": "",
-      "date_start": null,
-      "date_end": null,
-      "time": null,
-      "venue": "South Jazz Kitchen",
-      "source": "South Jazz Kitchen",
-      "source_url": "https://www.southjazzkitchen.com/jazz-club/",
-      "link": "https://www.southjazzkitchen.com/event/jj-sansaverino-christmas-concert-presented-by-unscripted-jazz/",
-      "price": null,
-      "categories": [
-        "jazz"
-      ],
-      "description": null
     },
     {
       "id": "c2b9018e2dce",
@@ -3170,7 +3203,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Closed today"
+      "description": "Open today: 10am-5pm"
     },
     {
       "id": "f4dc9cd75850",
@@ -3204,7 +3237,7 @@
       "categories": [
         "exhibition"
       ],
-      "description": "Closed today"
+      "description": "Open today: 10am-5pm"
     },
     {
       "id": "0365676fdf6f",
@@ -4021,16 +4054,16 @@
       "description": null
     },
     {
-      "id": "614f95d26cc9",
-      "title": "Art of Alchemy Guided Visit",
-      "date_display": "Jan 16 Sat 2pm-3pm",
+      "id": "964307b1f1bc",
+      "title": "Made of Wonder: A Whimsical Afternoon of Fiber, Creativity, and Crafting",
+      "date_display": "Jan 09 Sat 1pm-4pm",
       "date_start": null,
       "date_end": null,
-      "time": "2:00 PM",
+      "time": "1:00 PM",
       "venue": "Science History Institute",
       "source": "Science History Institute",
       "source_url": "https://www.sciencehistory.org/visit/events",
-      "link": "https://www.sciencehistory.org/visit/events/art-of-alchemy-guided-visit-20270116/",
+      "link": "https://www.sciencehistory.org/visit/events/made-of-wondera-whimsical-afternoon-of-fiber-creativity-and-crafting/",
       "price": null,
       "categories": [
         "lecture",
